@@ -46,9 +46,9 @@ func twoEditWords(queries []string, dictionary []string) []string {
 	return result
 }
 
-func main() {
-	queries := []string{"word", "note", "ants", "wood"}
-	dictionary := []string{"wood", "joke", "moat"}
-	result := twoEditWords(queries, dictionary)
-	println(result) // Output: ["word", "note", "wood"]
-}
+// func main() {
+// 	queries := []string{"word", "note", "ants", "wood"}
+// 	dictionary := []string{"wood", "joke", "moat"}
+// 	result := twoEditWords(queries, dictionary)
+// 	println(result) // Output: ["word", "note", "wood"]
+// }
