@@ -25,8 +25,8 @@ func distance(nums []int) []int64 {
 	return res
 }
 
-func main() {
-	nums := []int{1, 3, 1, 1, 2}
-	result := distance(nums)
-	fmt.Println(result) // Output: [5, 0, 3, 4, 0]
-}
+// func main() {
+// 	nums := []int{1, 3, 1, 1, 2}
+// 	result := distance(nums)
+// 	fmt.Println(result) // Output: [5, 0, 3, 4, 0]
+// }
