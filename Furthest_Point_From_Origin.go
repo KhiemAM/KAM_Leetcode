@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fmt"
+	// "fmt"
 	"math"
 )
 
@@ -19,8 +19,8 @@ func furthestDistanceFromOrigin(moves string) int {
 	return int(math.Abs(float64(L-R))) + B
 }
 
-func main() {
-	moves := "_R__LL_"
-	result := furthestDistanceFromOrigin(moves)
-	fmt.Println(result) // Output: 2
-}
+// func main() {
+// 	moves := "_R__LL_"
+// 	result := furthestDistanceFromOrigin(moves)
+// 	fmt.Println(result) // Output: 2
+// }
