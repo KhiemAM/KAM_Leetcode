@@ -12,9 +12,9 @@ func twoSum(nums []int, target int) []int {
 	return []int{}
 }
 
-func main() {
-	nums := []int{2, 7, 11, 15}
-	target := 9
-	result := twoSum(nums, target)
-	println(result[0], result[1]) // Output: 0 1
-}
+// func main() {
+// 	nums := []int{2, 7, 11, 15}
+// 	target := 9
+// 	result := twoSum(nums, target)
+// 	println(result[0], result[1]) // Output: 0 1
+// }
